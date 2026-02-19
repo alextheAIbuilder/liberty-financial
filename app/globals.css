@@ -1,0 +1,157 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #1E40AF;
+  --primary-light: #2563EB;
+  --gold: #F59E0B;
+  --gold-light: #FBBF24;
+  --white: #FFFFFF;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #FFFFFF;
+  color: #1F2937;
+  font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+  overflow-x: hidden;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #F1F5F9;
+}
+::-webkit-scrollbar-thumb {
+  background: #1E40AF;
+  border-radius: 3px;
+}
+
+/* Gradient text */
+.gradient-text-blue {
+  background: linear-gradient(135deg, #1E40AF, #3B82F6);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.gradient-text-gold {
+  background: linear-gradient(135deg, #F59E0B, #FBBF24);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Section backgrounds */
+.section-light {
+  background-color: #F8FAFF;
+}
+
+.section-white {
+  background-color: #FFFFFF;
+}
+
+/* Card shadows */
+.card-shadow {
+  box-shadow: 0 4px 24px rgba(30, 64, 175, 0.08);
+}
+
+.card-shadow-hover {
+  box-shadow: 0 12px 40px rgba(30, 64, 175, 0.15);
+}
+
+/* Blue accent line */
+.blue-line {
+  background: linear-gradient(90deg, #1E40AF, #3B82F6);
+}
+
+/* Gold line */
+.gold-line {
+  background: linear-gradient(90deg, #F59E0B, #FBBF24);
+}
+
+/* Shimmer effect for calculator */
+@keyframes shimmerAnim {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.shimmer-text {
+  background: linear-gradient(90deg, #F59E0B 25%, #FDE68A 50%, #F59E0B 75%);
+  background-size: 200% auto;
+  animation: shimmerAnim 3s infinite;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Calculator range slider */
+input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 3px;
+  background: #DBEAFE;
+  outline: none;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #1E40AF;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(30, 64, 175, 0.4);
+}
+
+input[type="range"]::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #1E40AF;
+  cursor: pointer;
+  border: none;
+}
+
+/* CTA button */
+.btn-primary {
+  background: linear-gradient(135deg, #1E40AF, #2563EB);
+  color: white;
+  font-weight: 700;
+  transition: all 0.2s;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, #1D3A9A, #1E40AF);
+  transform: translateY(-1px);
+  box-shadow: 0 8px 24px rgba(30, 64, 175, 0.35);
+}
+
+.btn-gold {
+  background: linear-gradient(135deg, #D97706, #F59E0B);
+  color: white;
+  font-weight: 700;
+  transition: all 0.2s;
+}
+
+.btn-gold:hover {
+  background: linear-gradient(135deg, #B45309, #D97706);
+  transform: translateY(-1px);
+  box-shadow: 0 8px 24px rgba(245, 158, 11, 0.35);
+}

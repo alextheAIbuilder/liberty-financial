@@ -1,0 +1,30 @@
+import type { Metadata } from "next";
+import "./globals.css";
+
+export const metadata: Metadata = {
+  title: "Liberty Financial Group | SBA Loan Broker | Fund Your Business Growth",
+  description:
+    "Get SBA loans from $50K to $5M. Liberty Financial Group connects businesses with the right funding — SBA 7(a), 504 loans, microloans, and equipment financing. Fast approval.",
+  keywords:
+    "SBA loan broker, SBA 7a loan, SBA 504 loan, small business loan, business financing, equipment financing, microloan",
+};
+
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
+  return (
+    <html lang="en">
+      <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        <link
+          href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700;800&display=swap"
+          rel="stylesheet"
+        />
+      </head>
+      <body className="antialiased">{children}</body>
+    </html>
+  );
+}
